@@ -1,0 +1,38 @@
+[
+  {
+    "trade_id": 1,
+    "timestamp": "2025-07-18 17:52:04",
+    "asset": "ETH",
+    "type": "LONG",
+    "entry_price": 3623.49,
+    "exit_price": null,
+    "pnl": 0.0,
+    "status": "OPEN",
+    "size_usdt": 15.0,
+    "size_asset": 0.0041
+  },
+  {
+    "trade_id": 2,
+    "timestamp": "2025-07-18 20:00:05",
+    "asset": "ETH",
+    "type": "LONG",
+    "entry_price": 3636.58,
+    "exit_price": null,
+    "pnl": 0.0,
+    "status": "OPEN",
+    "size_usdt": 20.0,
+    "size_asset": 0.0055
+  },
+  {
+    "trade_id": 3,
+    "timestamp": "2025-07-18 21:38:25",
+    "asset": "ETH",
+    "type": "SHORT",
+    "entry_price": 3581.3,
+    "exit_price": null,
+    "pnl": 0.0,
+    "status": "OPEN",
+    "size_usdt": 20.0,
+    "size_asset": 0.0056
+  }
+]

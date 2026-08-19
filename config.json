@@ -1,0 +1,98 @@
+{
+  "allowed_coins": [
+    "ETH",
+    "DOGE",
+    "HYPE",
+    "SOL",
+    "XRP",
+    "HBAR",
+    "BTC",
+    "LTC"
+  ],
+  "strategies": [
+    {
+      "asset": "ETH",
+      "tf": "15m",
+      "set_sl": false,
+      "sl_percentage": 0.0,
+      "set_tp": false,
+      "tp_percentage": 0.0,
+      "size_type": "usdt_amount",
+      "size_value": 888.0,
+      "leverage": 20,
+      "strategy_name": "short_rsi_macd_resistance",
+      "auto_long_enabled": false,
+      "auto_short_enabled": false
+    },
+    {
+      "asset": "ETH",
+      "tf": "15m",
+      "set_sl": false,
+      "sl_percentage": 0.0,
+      "set_tp": false,
+      "tp_percentage": 0.0,
+      "size_type": "usdt_amount",
+      "size_value": 888.0,
+      "leverage": 20,
+      "strategy_name": "bull_rsi_macd_support",
+      "auto_long_enabled": false,
+      "auto_short_enabled": false
+    },
+    {
+      "asset": "ETH",
+      "tf": "15m",
+      "set_sl": false,
+      "sl_percentage": 0.0,
+      "set_tp": false,
+      "tp_percentage": 0.0,
+      "size_type": "usdt_amount",
+      "size_value": 888.0,
+      "leverage": 20,
+      "strategy_name": "bb_rally_reversal",
+      "auto_long_enabled": false,
+      "auto_short_enabled": false
+    },
+    {
+      "asset": "ETH",
+      "tf": "15m",
+      "set_sl": false,
+      "sl_percentage": 0.0,
+      "set_tp": false,
+      "tp_percentage": 0.0,
+      "size_type": "usdt_amount",
+      "size_value": 888.0,
+      "leverage": 20,
+      "strategy_name": "bb_crash_reversal",
+      "auto_long_enabled": false,
+      "auto_short_enabled": false
+    },
+    {
+      "asset": "ETH",
+      "tf": "15m",
+      "set_sl": false,
+      "sl_percentage": 0.0,
+      "set_tp": false,
+      "tp_percentage": 0.0,
+      "size_type": "usdt_amount",
+      "size_value": 888.0,
+      "leverage": 20,
+      "strategy_name": "bull_cci_divergence",
+      "auto_long_enabled": false,
+      "auto_short_enabled": false
+    },
+    {
+      "asset": "ETH",
+      "tf": "15m",
+      "set_sl": false,
+      "sl_percentage": 0.0,
+      "set_tp": false,
+      "tp_percentage": 0.0,
+      "size_type": "usdt_amount",
+      "size_value": 888.0,
+      "leverage": 20,
+      "strategy_name": "short_ao_divergence",
+      "auto_long_enabled": false,
+      "auto_short_enabled": false
+    }
+  ]
+}
